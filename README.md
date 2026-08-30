@@ -64,7 +64,7 @@ A Python script (running in an Anaconda Cloud notebook) takes the downloaded ful
 
 AWS S3 and Snowflake are connected via:
 
-- **Storage Integration** — a secure way for Snowflake to read files from S3.
+- **Storage Integration** — a secure way for Snowflake to read files from S3. IAM role creation is not part of this project as it was created on a different one and remain on my account since its in use for my snowflake account
 - **External Stage** — defines the S3 location inside Snowflake.
 
 ### 3. Automated Data Load with Snowpipe
